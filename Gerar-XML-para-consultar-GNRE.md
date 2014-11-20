@@ -39,6 +39,9 @@ Para realizar a consulta, nós precisamos:
 - Incluir no objeto lote nossa guia a ser consultada, veja abaixo.
 
 $setup = new MinhaConfiguracao();
+
 $conn = new Gnre\Webservice\Connection($setup,array(), array());
+
 $resquest = $conn->doRequest('http://sefaz.com.br');
+
 echo $retorno;
