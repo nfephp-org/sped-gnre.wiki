@@ -31,7 +31,7 @@ O código a cima irá gerar o seguinte XML :
             </TConsLote_GNRE>
         </gnreDadosMsg>
     </soap12:Body>
-
+````
 Para realizar a consulta, nós precisamos:
 
 - Criar o objeto Setup com nossas configurações, saiba mais em [Setup](https://github.com/marabesi/gnrephp/wiki/J%C3%A1-possuo-os-dados-extra%C3%ADdos-do-certificado,-o-que-fazer-%3F)
