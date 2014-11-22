@@ -4,7 +4,7 @@ Crie o composer.json
 
 // composer.json
 
-{
+```{
 
     "name": "marabesi/gnre",
 
@@ -43,6 +43,7 @@ Crie o composer.json
             "Gnre": "lib"
 
         }
+```
 
 execute o composer.phar install
 
@@ -61,4 +62,3 @@ define("DOMPDF_ENABLE_AUTOLOAD", false);
 Salve o arquivo e execute o composer novamente.
 
 execute o composer.phar update
-
