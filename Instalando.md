@@ -2,7 +2,7 @@ Via composer
 
 Crie o composer.json 
 
-`{
+```{
 
     "name": "marabesi/gnre",
 
