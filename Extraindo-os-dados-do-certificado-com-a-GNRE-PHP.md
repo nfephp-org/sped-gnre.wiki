@@ -3,6 +3,7 @@ Caso você não tenha os metadados necessários extraidos do certificado a GNRE 
 1.Para extrair os dados do certificado iremos utilizar as classes da API, e para começar informe o caminho completo do certificado ao instanciar a classe  Gnre\Configuration\CertificatePfxFileOperation
 
 `use Gnre\Configuration\CertificatePfxFileOperation;`
+
 `$certificadoArquivo = new CertificatePfxFileOperation('/caminho/do/certificado/cert.pfx');`
 
 2.Para o nosso segundo passo iremos utilizar a classe CertificatePfx para extrair os dados que precisamos e nesse momento precisamos passar a senha do certificado
