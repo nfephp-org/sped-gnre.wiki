@@ -3,7 +3,6 @@ Via composer
 Crie o composer.json 
 
 ```{
-
     "name": "marabesi/gnre",
 
     "description": "API para a emissão de guias GNRE para a SEFAZ",
