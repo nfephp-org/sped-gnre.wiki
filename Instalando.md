@@ -2,9 +2,7 @@ Via composer
 
 Crie o composer.json 
 
-// composer.json
-
-```{
+`{
 
     "name": "marabesi/gnre",
 
@@ -43,7 +41,7 @@ Crie o composer.json
             "Gnre": "lib"
 
         }
-```
+`
 
 execute o composer.phar install
 
