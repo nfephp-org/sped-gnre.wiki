@@ -2,7 +2,7 @@ Via composer
 
 Crie o composer.json 
 
-```{
+`{
     "name": "marabesi/gnre",
 
     "description": "API para a emissão de guias GNRE para a SEFAZ",
@@ -39,8 +39,7 @@ Crie o composer.json
 
             "Gnre": "lib"
 
-        }
-`
+        }`
 
 execute o composer.phar install
 
