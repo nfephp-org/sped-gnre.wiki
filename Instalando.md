@@ -4,25 +4,10 @@ Crie o composer.json
 
 ```
 {
-    "name": "marabesi/gnre",
-    "description": "API para a emissão de guias GNRE para a SEFAZ",
-    "license": "GNU",
-    "authors": [
-        {
-            "name": "Matheus Marabesi",
-            "email": "matheus.marabesi@gmail.com"
-        }
-    ],
-    "minimum-stability": "beta",
     "require": {
         "php": ">=5.3.0",
         "mikey179/vfsStream": "1.*",
         "dompdf/dompdf" : "0.6.*"
-    },
-    "autoload": {
-        "psr-0": {
-            "Gnre": "lib"
-        }
     }
 }
 ```
