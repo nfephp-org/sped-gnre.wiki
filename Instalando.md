@@ -4,11 +4,9 @@ Crie o composer.json
 
 ```
 {
-    "require": {
-        "php": ">=5.3.0",
-        "mikey179/vfsStream": "1.*",
-        "dompdf/dompdf" : "0.6.*"
-    }
+   "require": {
+       "marabesi/gnre": "dev-master"
+   }
 }
 ```
 execute o composer.phar install
