@@ -10,7 +10,7 @@ Os estados não atendidos nessa versão possuem diferentes webservices para a re
 
 * (ES)	Espírito Santo
 * (SP)	São Paulo
-* (RJ)	Rio de Janeiro
+* (RJ)	Rio de Janeiro (Site oficial do governo com a documentação de integração do GNRE para o RJ http://www.fazenda.rj.gov.br/sefaz/faces/oracle/webcenter/portalapp/pages/navigation-renderer.jspx?_afrLoop=102399094080000&datasource=UCMServer%23dDocName%3A3380027&_afrWindowMode=0&_adf.ctrl-state=o7k4macno_4)
 
 ## Estados atendidos
 
