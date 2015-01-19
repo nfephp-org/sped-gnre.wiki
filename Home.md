@@ -4,6 +4,10 @@ Toda documentação referente a API GNRE PHP será exibida aqui e atualizada con
 
 A wiki do github foi escolhida como a oficial da API para que se torne um ponto central de informações relevantes na hora utiliza-la
 
+## Tipo de certificado
+
+Para utilizar é necessário possuir um **certificado A1** e para alguns estados é necessário pedir a liberação do CNPJ/CPF para emitir as guias GNRE
+
 ## Estados NÃO atendidos
 
 Os estados não atendidos nessa versão possuem diferentes webservices para a recepção/consulta do GNRE. Em futuras versões da API esse recurso será adicionado
