@@ -16,19 +16,21 @@ Para um melhor entendimento basta visualizar qual a tag do XML você precisa pre
 
 A única exceção de preenchimento que você deve se atentar é á tag c39_camposExtras que é necessário informar um array com os elementos:
 
-`$guia1->c39_camposExtras = array(`
-    `0 => array(`
-        `'campoExtra' => array(`
-            `'codigo' => 11,`
-            `'tipo' => 'T',`
-            `'valor' => 'teste'`
-        `)`
-    `),`
-    `1 => array(`
-        `'campoExtra' => array(`
-            `'codigo' => 11,`
-            `'tipo' => 'T',`
-            `'valor' => 'teste'`
-        `)`
-    `)`
-`);`
+```
+$guia1->c39_camposExtras = array(
+    0 => array(
+        'campoExtra' => array(
+            'codigo' => 11,
+            'tipo' => 'T',
+            'valor' => 'teste'
+        )
+    ),
+    1 => array(
+        'campoExtra' => array(
+            'codigo' => 11,
+            'tipo' => 'T',
+            'valor' => 'teste'
+        )
+    )
+);
+```
