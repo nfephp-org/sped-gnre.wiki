@@ -2,7 +2,7 @@
 
 Antes de enviar algum lote para a SEFAZ você deve primeramente seguis esses passo:
 
-1) [Extrair os dados do certificado](https://github.com/marabesi/gnrephp/wiki/Extraindo-os-dados-do-certificado-com-a-GNRE-PHP) e [Criar uma classe de configuração](https://github.com/marabesi/gnrephp/wiki/J%C3%A1-possuo-os-dados-extra%C3%ADdos-do-certificado,-o-que-fazer-%3F)
+1) [Extrair os dados do certificado](https://github.com/nfephp-org/sped-gnre/wiki/3%29-Extraindo-os-dados-do-certificado-com-a-GNRE-PHP) e [Criar uma classe de configuração](https://github.com/nfephp-org/sped-gnre/wiki/4%29-J%C3%A1-possuo-os-dados-extra%C3%ADdos-do-certificado,-o-que-fazer-%3F)
 
 2) Ter um lote do tipo \Gnre\Sefaz\Lote (não é necessário ter nenhuma guia no lote, porém a resposta da SEFAZ será com uma mensagem de erro de validação)
 
