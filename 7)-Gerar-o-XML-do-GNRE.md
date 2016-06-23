@@ -20,7 +20,8 @@ Toda a guia do GNRE deve ser enviada para a SEFAZ dentro de um lote para isso a 
 
 O código a cima irá gerar o seguinte XML :
 
-```<soap12:Header>
+```
+<soap12:Header>
     <gnreCabecMsg xmlns="http://www.gnre.pe.gov.br/wsdl/processar">
         <versaoDados>1.00</versaoDados>
     </gnreCabecMsg>
